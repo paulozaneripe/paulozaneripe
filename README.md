@@ -1,0 +1,21 @@
+<h2 align="center">Hey, I'm Paulo Zaneripe!</h2>
+<div align="center">
+  <a href="https://br.linkedin.com/in/paulozaneripe" target="_blank"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" title="Paulo's Linkedin" alt="Paulo's Linkedin" target="_blank"></a>
+</div><br>
+
+- 🇧🇷 Born in Tubarão, Brazil
+- 🎓 Graduate in Analysis and Systems Development.
+<br>
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=paulozaneripe&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10"/>
+  <img  height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=paulozaneripe&show_icons=true&card_width=350&layout=compact&theme=tokyonight&hide_border=true"/>
+  <h3>Tools & Languages I work with</h3>
+  <img src="https://img.shields.io/badge/Spring-4d9146?logo=spring&logoColor=fff&style=for-the-badge" alt="Spring" />
+  <img src="https://img.shields.io/badge/Java-4C352C?style=for-the-badge&logo=mocha&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Node.js-4b7a3c?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/TypeScript-0074C3?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PostgreSQL-2F5C8B?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+</div>
